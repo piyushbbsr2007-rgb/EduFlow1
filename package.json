@@ -1,0 +1,21 @@
+{
+  "name": "eduflow-lms",
+  "version": "1.0.0",
+  "description": "EduFlow - Full Stack Online Learning Management System (MERN)",
+  "scripts": {
+    "dev:backend": "cd LMS-backend && npm run dev",
+    "dev:frontend": "cd LMS-frontend && npm run dev",
+    "seed": "cd LMS-backend && npm run seed"
+  },
+  "keywords": [
+    "lms",
+    "mern",
+    "education",
+    "react",
+    "node",
+    "express",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT"
+}
